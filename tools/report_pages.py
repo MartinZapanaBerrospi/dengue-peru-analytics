@@ -450,7 +450,7 @@ p6 = {"name": "p6_brotes", "displayName": "2. Alerta temprana",
           {"_Medidas.Casos hasta el umbral (país)": LIGHT, "_Medidas.Exceso sobre el umbral (país)": RED,
            "_Medidas.Umbral del canal (país)": INK},
           tooltips=[CASOS, measure("Mediana histórica (país)", "Mediana de los 5 años previos")]),
-    note_measure("nota_canal", 420, 300, 400, 40, "Nota del canal"),
+    note_measure("nota_canal", 420, 290, 400, 60, "Nota del canal"),
     top_n(table("tabla_canal", 848, 72, 408, 300, "Departamentos con más semanas sobre el umbral", [
         column("dim_departamento", "departamento", "Departamento"),
         measure("Semanas sobre el canal", "Semanas sobre el umbral"),
