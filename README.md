@@ -169,3 +169,9 @@ se abre y se actualiza directamente (ver [`powerbi/README.md`](powerbi/README.md
   (CDC Perú): cifras oficiales para validar.
 
 Son estadísticas de vigilancia sin nombres ni documentos de las personas. Código bajo licencia [MIT](LICENSE).
+
+## Autor
+
+**Martín Zapana Berrospi** — Estudiante de Ingeniería de Sistemas y Bachiller en Ciencias con mención en Matemática, Universidad Nacional de Ingeniería (UNI).
+
+[Portafolio](https://www.martinzapana.com) · [LinkedIn](https://www.linkedin.com/in/martin-eduardo-zapana-berrospi/) · [GitHub](https://github.com/MartinZapanaBerrospi)
